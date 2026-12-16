@@ -31,3 +31,7 @@ Bindu also hides the minimap. To change any of this, or if the font or dots do n
 "editor.guides.indentation": false,
 "editor.minimap.enabled": false
 ```
+
+### Using it with Dhoop Chhaon
+
+Each theme sets its own default font, and VS Code uses only one of them. If you install both, disable the one you are not using, or add the settings above to choose for yourself.

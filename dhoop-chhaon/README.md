@@ -26,3 +26,7 @@ VS Code themes cannot carry a font inside them, so install the font files on you
 ```json
 "editor.fontFamily": "'Chhaon Mono', 'Cascadia Code', Menlo, Consolas, monospace"
 ```
+
+### Using it with Bindu
+
+Each theme sets its own default font, and VS Code uses only one of them. If you install both, disable the one you are not using, or add the settings above to choose for yourself.
