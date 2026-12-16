@@ -1,0 +1,55 @@
+{
+  "name": "dhoop-chhaon",
+  "displayName": "Dhoop Chhaon",
+  "description": "Two jewel-toned dark themes in the colours of a silk sari, with flowing script keywords.",
+  "version": "1.0.0",
+  "publisher": "beingkumara",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark",
+    "vibrant",
+    "cursive",
+    "italic"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dhoop Chhaon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dhoop-chhaon-color-theme.json"
+      },
+      {
+        "label": "Dhoop Chhaon Mor",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dhoop-chhaon-mor-color-theme.json"
+      }
+    ],
+    "configurationDefaults": {
+      "editor.fontFamily": "'Chhaon Mono', 'Cascadia Code', Menlo, Consolas, monospace",
+      "editor.fontSize": 15,
+      "editor.lineHeight": 1.65,
+      "editor.bracketPairColorization.enabled": true
+    }
+  },
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#22122B",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/beingkumara/vscode-themes.git"
+  },
+  "homepage": "https://github.com/beingkumara/vscode-themes#readme",
+  "bugs": {
+    "url": "https://github.com/beingkumara/vscode-themes/issues"
+  }
+}

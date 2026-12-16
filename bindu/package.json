@@ -1,0 +1,58 @@
+{
+  "name": "bindu",
+  "displayName": "Bindu",
+  "description": "One background, one ink, one dot of colour: your cursor. A minimal theme in light and dark.",
+  "version": "1.0.0",
+  "publisher": "beingkumara",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "light",
+    "dark",
+    "minimal",
+    "monochrome"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Bindu",
+        "uiTheme": "vs",
+        "path": "./themes/bindu-color-theme.json"
+      },
+      {
+        "label": "Bindu Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/bindu-dark-color-theme.json"
+      }
+    ],
+    "configurationDefaults": {
+      "editor.fontFamily": "'Bindu Mono', 'Cascadia Code', Menlo, Consolas, monospace",
+      "editor.fontSize": 15,
+      "editor.lineHeight": 1.65,
+      "editor.renderWhitespace": "boundary",
+      "editor.guides.indentation": false,
+      "editor.bracketPairColorization.enabled": false,
+      "editor.minimap.enabled": false
+    }
+  },
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1A1B1D",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/beingkumara/vscode-themes.git"
+  },
+  "homepage": "https://github.com/beingkumara/vscode-themes#readme",
+  "bugs": {
+    "url": "https://github.com/beingkumara/vscode-themes/issues"
+  }
+}
